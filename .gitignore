@@ -1,0 +1,22 @@
+# Thư mục gốc không đưa lên Git
+/*1_1_CPP_HV_Tan_Nhat/
+/KHKT/
+/.vscode/
+
+# Trong HSG/: chỉ theo dõi mã nguồn C/C++, tự động chặn mọi file thực thi không đuôi mở rộng
+HSG/**
+!HSG/**/
+!HSG/**/*.cpp
+!HSG/**/*.h
+!HSG/**/*.hpp
+!HSG/**/*.c
+
+# Thư mục nộp BTVN & file build/debug/rác hệ thống (đặt sau allowlist để luôn được chặn)
+**/BTVN_Nop/
+*.dSYM/
+*.o
+*.out
+*.exe
+tempCodeRunnerFile*
+.DS_Store
+~$*
